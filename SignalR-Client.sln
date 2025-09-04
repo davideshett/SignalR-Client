@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalR-Client", "SignalR-Client.csproj", "{59AED520-56E9-417A-BC44-C57F82F58DEC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59AED520-56E9-417A-BC44-C57F82F58DEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59AED520-56E9-417A-BC44-C57F82F58DEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59AED520-56E9-417A-BC44-C57F82F58DEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59AED520-56E9-417A-BC44-C57F82F58DEC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
